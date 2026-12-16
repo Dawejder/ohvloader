@@ -1,3 +1,3 @@
 # OHVLoader
 Mod loader for OHV.
-WIP (Work in progress, estiamted release date is XX-12-2026)
+18th December of 2026 - GMT 14:00
